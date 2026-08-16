@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portfolio-agent"
+version = "0.1.0"
+description = "A small starter AI agent project"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "GitHub Copilot" }]
+
+[project.scripts]
+portfolio-agent = "agent.cli:main"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

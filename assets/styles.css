@@ -295,9 +295,14 @@ p { margin: 0; }
 
 .section-head {
   display: grid;
-  gap: 18px;
-  grid-template-columns: minmax(0, 0.72fr) minmax(300px, 1fr);
+  column-gap: 42px;
+  row-gap: 18px;
+  grid-template-columns: minmax(360px, 0.95fr) minmax(300px, 1fr);
   margin-bottom: 30px;
+}
+
+.section-head h1 {
+  overflow-wrap: anywhere;
 }
 
 .section-head p,
